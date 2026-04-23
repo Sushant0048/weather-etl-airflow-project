@@ -1,4 +1,4 @@
- Weather ETL Pipeline with Apache Airflow
+Simple Weather ETL Pipeline with Apache Airflow
 
 This project demonstrates a simple **ETL (Extract, Transform, Load)** pipeline using **Apache Airflow**.
 It extracts **real-time weather data** from the [Open-Meteo API](https://open-meteo.com/), transforms it, and loads it into a **PostgreSQL database** automatically.
